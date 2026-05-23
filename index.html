@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏛️ X Walrus Vault</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0f;
+            color: #e0e0e0;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 1px solid #1e3a5f;
+        }
+        .header h1 { font-size: 1.8em; background: linear-gradient(90deg, #00d4ff, #7b2ff7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 6px; }
+        .header p { color: #8899aa; font-size: 0.95em; }
+        .header .stats { margin-top: 12px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+        .header .stats span { background: rgba(255,255,255,0.05); padding: 6px 16px; border-radius: 20px; border: 1px solid #1e3a5f; font-size: 0.85em; }
+        .header .stats strong { color: #00d4ff; }
+        .container { max-width: 700px; margin: 0 auto; padding: 16px; }
+        .tweet-card { background: #111120; border: 1px solid #1a1a3e; border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+        .tweet-author { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+        .avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #00d4ff, #7b2ff7); display: flex; align-items: center; justify-content: center; font-weight: bold; color: white; font-size: 1.1em; }
+        .name { font-weight: 600; }
+        .timestamp { color: #667788; font-size: 0.8em; }
+        .tweet-text { font-size: 1em; line-height: 1.5; margin-bottom: 10px; white-space: pre-wrap; word-wrap: break-word; }
+        .tweet-meta { display: flex; gap: 12px; font-size: 0.85em; flex-wrap: wrap; }
+        .tweet-meta a { color: #00d4ff; text-decoration: none; }
+        .tweet-meta a:hover { text-decoration: underline; }
+        .walrus-badge { background: #0a2a1f; color: #00e676; padding: 3px 10px; border-radius: 12px; font-size: 0.8em; border: 1px solid #1a4a2f; }
+        .blob-id { font-family: monospace; font-size: 0.75em; color: #445; margin-top: 6px; word-break: break-all; }
+        .footer { text-align: center; padding: 24px; color: #444; font-size: 0.8em; }
+        .footer a { color: #00d4ff; text-decoration: none; }
+        .note { background: #1a2a1a; border: 1px solid #2a4a2a; border-radius: 8px; padding: 12px; margin-bottom: 16px; font-size: 0.85em; color: #aaffaa; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🏛️ X Walrus Vault</h1>
+        <p>Every tweet, stored forever on Walrus. Immutable. Decentralized. Permanent.</p>
+        <div class="stats">
+            <span>📝 <strong>7</strong> tweets</span>
+            <span>💾 <strong>2.55 KB</strong> on Walrus</span>
+            <span>🔗 <strong>1</strong> author</span>
+        </div>
+    </div>
+    <div class="container">
+        <div class="note">
+            ✅ Each tweet below is stored as an immutable Walrus blob on Sui via Tatum RPC.
+            Click <strong>🧊 Walrus ✓</strong> to verify on the Walrus aggregator.
+        </div>
+        
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">This tweet is now stored on Walrus. Forever. Immutable. Verifiable. #TatumXWalrusHackathon</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/@satyaxbt" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/i6_X44oU-I4k06IVviPKz6jTuuj_7ulmzO0obax78jA" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: i6_X44oU-I4k06IVviPKz6jTuuj_7ulmzO0obax78jA</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">Argue with your friends. Store the receipts on Walrus. Immutable. Forever.</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/5" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/SBR0z7TFye2t-LWp7ryfZ6IoxIK9eX3wlPEL9TgjuT4" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: SBR0z7TFye2t-LWp7ryfZ6IoxIK9eX3wlPEL9TgjuT4</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">Tatum x Walrus hackathon is live! $2,000 prize pool. Building something with decentralized storage on Sui. Let's go! 🔥 #Web3 #Sui</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/4" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/a8oO994io4BJQukFVfdfaQYh80_IWgW-GJ6xw027nxU" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: a8oO994io4BJQukFVfdfaQYh80_IWgW-GJ6xw027nxU</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">AI agents need memory that persists. Walrus blobs are perfect for agent state - immutable, always available, content-addressed. Game changer for autonomous systems.</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/3" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/YhSfrM13U6u19LGZ13dnAUIr9Zmn0vFcoiv0zefv2yM" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: YhSfrM13U6u19LGZ13dnAUIr9Zmn0vFcoiv0zefv2yM</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">Hot take: The most underrated thing in crypto right now is decentralized storage. Walrus at $0.023/GB/mo is cheaper than AWS for most use cases. And it's verifiable.</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/2" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/L32cwfNYVHj0rOnpQjqEq64e1SMEEWgdC9_cnGBK4Ss" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: L32cwfNYVHj0rOnpQjqEq64e1SMEEWgdC9_cnGBK4Ss</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">Just finished deploying my first Sui Move contract. The developer experience is 🔥. Walrus for storage, Sui for compute. This is the way.</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/1" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/EmgehKQH7ski1_3CCbxAqrN-bSEULf1gpiPqvrRypns" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: EmgehKQH7ski1_3CCbxAqrN-bSEULf1gpiPqvrRypns</div>
+    </div>
+    <div class="tweet-card">
+        <div class="tweet-author">
+            <div class="avatar">S</div>
+            <div>
+                <div class="name">@satyaxbt</div>
+                <div class="timestamp">2026-05-23</div>
+            </div>
+        </div>
+        <div class="tweet-text">🚀 Just shipped something exciting! Testing X Walrus Vault - every tweet stored forever on Walrus. Immutable. Decentralized. Permanent. #Web3 #Walrus</div>
+        <div class="tweet-meta">
+            <a href="https://x.com/satyaxbt/status/123456789" target="_blank">🔗 View on X</a>
+            <a href="https://aggregator.walrus-testnet.walrus.space/v1/qUIiu2GHJD_jQUASJRj6_vnn2EDsOwS3DREmjIZXc5M" target="_blank" class="walrus-badge">🧊 Walrus ✓</a>
+        </div>
+        <div class="blob-id">Blob: qUIiu2GHJD_jQUASJRj6_vnn2EDsOwS3DREmjIZXc5M</div>
+    </div>
+    </div>
+    <div class="footer">
+        Powered by <a href="https://tatum.io">Tatum</a> RPC + <a href="https://walrus.xyz">Walrus</a> Storage<br>
+        <a href="https://github.com/oktavian3/xwalrus-vault">View on GitHub</a>
+    </div>
+</body>
+</html>
